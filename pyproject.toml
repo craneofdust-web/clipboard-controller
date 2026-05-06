@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "clipboard-controller"
+version = "0.2.0"
+description = "GUI for parallel-dispatch multi-AI review: walk through TX prompts, route inbound RX clipboard packets back to per-AI inbox files."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "craneofdust-web" }]
+keywords = ["clipboard", "tkinter", "multi-ai", "review-workflow", "i18n"]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: X11 Applications",
+  "Environment :: Win32 (MS Windows)",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: Microsoft :: Windows",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Office/Business",
+  "Topic :: Software Development :: User Interfaces",
+]
+dependencies = []
+
+[project.optional-dependencies]
+yaml = ["PyYAML>=6.0"]
+
+[project.scripts]
+clipboard-controller = "controller:main"
+
+[project.urls]
+Homepage = "https://github.com/craneofdust-web/clipboard-controller"
+Issues = "https://github.com/craneofdust-web/clipboard-controller/issues"
+
+[tool.setuptools]
+py-modules = ["controller"]

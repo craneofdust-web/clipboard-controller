@@ -1,0 +1,34 @@
+{
+  "_comment": "Copy this file to config.json (gitignored) and fill in project_root + label maps for your own multi-AI flow. The schema is documented in README.md.",
+
+  "project_root": "/path/to/your/workspace",
+
+  "init_prompts_search_paths": [
+    "{project}/prompts/init-prompts-r{N}.md",
+    "{HOME}/Downloads/init-prompts-r{N}.md"
+  ],
+
+  "language": "en",
+
+  "_codename_note": "Codenames must be A..R (single letters). Keep order in state.yaml::ai_order. The maps below assign each codename a model and group label; missing entries fall back to '?'.",
+
+  "model_labels": {
+    "A": "GPT window 1",
+    "B": "GPT window 2",
+    "C": "Claude window 1",
+    "D": "Gemini window 1"
+  },
+
+  "model_group_labels": {
+    "A": "GPT", "B": "GPT",
+    "C": "Claude",
+    "D": "Gemini"
+  },
+
+  "model_icons": {
+    "_comment": "Optional. Map group label → PNG path (relative to controller.py or absolute). Missing icons fall back to the text label.",
+    "GPT": "assets/icons/gpt.png",
+    "Claude": "assets/icons/claude.png",
+    "Gemini": "assets/icons/gemini.png"
+  }
+}

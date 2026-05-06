@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Per-user runtime state — never check in
+config.json
+.theme.json
+.lang.json
+
+# Build / dist
+build/
+dist/
+*.egg
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+.idea/
+.vscode/
+
+# Test / cache
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# User-supplied icon assets (binary, often licensed differently)
+# Keep the folder structure but not the binaries — comment out if you want
+# to ship default icons with the repo.
+assets/icons/*.png
+assets/icons/*.svg
+!assets/icons/.gitkeep
+!assets/icons/README.md
